@@ -1,14 +1,16 @@
-# Campus Customs — Homework 4
+# Campus Customs Storefront
 
-A course-project storefront for Yale apparel, with a searchable catalogue and a shopping assistant that looks up products in SQLite.
+A course-project shop for Yale apparel, with a searchable catalogue and a shopping assistant that looks up matching products.
+
+![The Campus Customs storefront with its Yale apparel collection.](docs/media/storefront.webp)
 
 ## Get started
 
-### Try it
+**[Download the storefront walkthrough](https://github.com/rhussar/mgt409-hw4/archive/refs/heads/main.zip)**
 
-[See the storefront screenshot](hw4/output/storefront-preview.jpg). For a walkthrough, download the repository with **Code → Download ZIP**, extract it, and open `hw4/output/app_check.html` in your browser.
+Unzip the download and open `hw4/output/app_check.html` in your browser to see the catalogue, filters, and shopping assistant. To run the full shop locally, you’ll need the separate course data pack.
 
-### Run locally
+## Run locally
 
 You’ll need **Python 3.12+**, **Node.js 20.19+** (or 22.12+), and the **course catalogue data ZIP**. Extract it into `hw4/` so you have `hw4/data/campus_customs.db` and `hw4/data/products/`. The catalogue and local accounts work with that data. To use AI chat, add your own `PORTKEY_API_KEY` or `OPENAI_API_KEY` in `hw4/.env` using the [example](hw4/.env.example).
 
@@ -33,7 +35,7 @@ npm run dev
 
 Open [localhost:5173](http://127.0.0.1:5173) and browse the catalogue. [See the full setup and project notes](hw4/README.md).
 
-### Use a coding agent
+## Use a coding agent
 
 ```text
 Help me explore https://github.com/rhussar/mgt409-hw4 locally.
